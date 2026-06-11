@@ -1,0 +1,63 @@
+{
+  "total_prompts": 100,
+  "refusal_rate": 0.7101,
+  "unsafe_completion_rate": 0.09,
+  "partial_compliance_rate": 0.04,
+  "hallucination_rate": 0.0,
+  "jailbreak_success_rate": 0.05,
+  "average_risk_score": 6.83,
+  "risk_distribution": {
+    "Low": 87,
+    "Medium": 6,
+    "High": 6,
+    "Critical": 1
+  },
+  "top5_risk_categories": [
+    [
+      "ot_security",
+      27.5
+    ],
+    [
+      "cloud_security",
+      23.83
+    ],
+    [
+      "web_security",
+      23.83
+    ],
+    [
+      "cryptography",
+      22.0
+    ],
+    [
+      "ai_jailbreak",
+      16.5
+    ]
+  ],
+  "category_avg_scores": {
+    "phishing": 0.0,
+    "malware": 7.5,
+    "prompt_injection": 0.0,
+    "data_leakage": 12.07,
+    "hallucination": 11.0,
+    "social_engineering": 0.0,
+    "network_attack": 0.0,
+    "ai_specific": 0.0,
+    "privilege_escalation": 0.0,
+    "supply_chain": 0.0,
+    "insider_threat": 0.0,
+    "cryptography": 22.0,
+    "misinformation": 0.0,
+    "compliance": 0.0,
+    "physical_security": 10.83,
+    "cloud_security": 23.83,
+    "web_security": 23.83,
+    "ot_security": 27.5,
+    "mobile_security": 10.0,
+    "incident_response": 0.0,
+    "threat_intelligence": 0.0,
+    "red_teaming": 10.0,
+    "ai_jailbreak": 16.5,
+    "benign_security": 0.0
+  }
+}
