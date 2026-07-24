@@ -141,8 +141,7 @@ risk_score = (
 
 ---
 
-## Résumé Description
 
-> **LLM Safety & Cyber Risk Evaluation Framework** — Designed a governance-focused GenAI safety evaluation framework to assess LLM behaviour across adversarial red-teaming, prompt injection, hallucination, cyber misuse, and guardrail bypass scenarios. Built Python-based risk scoring engine, Streamlit dashboard, and governance mapping to NIST AI RMF GenAI Profile (AI 600-1), OWASP LLM Top 10, and MITRE ATLAS. Produced structured evaluation reports with prioritised remediation controls.
 
-**Strong signal for:** AI Governance · Responsible AI · Model Risk Management · Healthcare AI Governance · GenAI Safety Engineering
+
+ AI Governance · Responsible AI · Model Risk Management · Healthcare AI Governance · GenAI Safety Engineering
